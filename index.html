@@ -1,0 +1,30 @@
+<div class="tabs">
+  <button type="button" id="tabOrderBtn" class="tab-btn active" onclick="window.switchMainTab('order')">طلب دواء / روشتة</button>
+  <button type="button" id="tabComplaintBtn" class="tab-btn" onclick="window.switchMainTab('complaint')">الشكاوى</button>
+</div>
+
+<div id="orderSection" class="card">
+  <h2 style="margin:0 0 8px;font-size:17px;color:var(--primary-dark);">إرسال طلب / روشتة</h2>
+  <label for="cName">الاسم بالكامل *</label>
+  <input type="text" id="cName" placeholder="اكتب اسمك بالكامل" />
+  <label for="cPhone">رقم الموبايل *</label>
+  <input type="tel" id="cPhone" placeholder="01xxxxxxxxx" dir="ltr" />
+  <label for="cAddress">العنوان بالتفصيل *</label>
+  <textarea id="cAddress" rows="2" placeholder="الشارع، العمارة، الدور"></textarea>
+  <label for="cProduct">اسم المنتج (اختياري)</label>
+  <input type="text" id="cProduct" placeholder="مثال: بانادول إكسترا" />
+  <label for="cImage">صورة الروشتة (اختياري)</label>
+  <input type="file" id="cImage" accept="image/*" />
+  <button type="button" id="submitOrderBtn" class="btn btn-primary" onclick="window.submitOrder()">إرسال الطلب</button>
+  <div id="orderMsg" class="msg"></div>
+</div>
+
+<div id="complaintSection" class="card" style="display:none;">
+  <h2 style="margin:0 0 8px;font-size:17px;color:var(--danger);">تقديم شكوى</h2>
+  <label for="compPhone">رقم الموبايل *</label>
+  <input type="tel" id="compPhone" placeholder="01xxxxxxxxx" dir="ltr" />
+  <label for="compText">تفاصيل الشكوى *</label>
+  <textarea id="compText" rows="3"></textarea>
+  <button type="button" id="submitCompBtn" class="btn btn-primary" onclick="window.submitComplaint()">إرسال الشكوى</button>
+  <div id="compMsg" class="msg"></div>
+</div>
